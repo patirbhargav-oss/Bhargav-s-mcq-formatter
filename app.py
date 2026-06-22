@@ -6,7 +6,7 @@ from docx.shared import Inches
 
 st.set_page_config(page_title="MCQ Formatter", layout="wide")
 
-st.title("📚 MCQ Formatter")
+st.title("📚 Bhargav's MCQ Formatter")
 
 raw_text = st.text_area(
     "Paste Questions Here",
